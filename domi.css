@@ -1,0 +1,127 @@
+/* Domi site — tokens from the live Domi app, rent-reconciliation static/theme.css:10-66 (checked 2026-12-17). */
+:root{
+  /* Values from rent-reconciliation static/theme.css (Domi's live look since 2026-10-27:
+     forest frame, emerald actions, warm paper). Variable names kept so the rules below are unchanged;
+     "--blue*" here is Domi's brand accent (emerald), not the app's info-blue. */
+  --bg:#F6F6F2; --surface:#FFFFFF; --ink:#1B211E; --ink-2:#59625D;
+  --border:rgba(27,33,30,0.11); --border-strong:rgba(27,33,30,0.20);
+  --blue:#2E8B62; --blue-hover:#26774F; --blue-ink:#1E6B49; --blue-soft:#E8F3EC;
+  --forest:#1E4D3A; --forest-2:#153829;
+  --green-soft:#E8F3EC; --green-dark:#1E6B49; --red-ink:#C8423B; --orange-ink:#B45309;
+  --orange-soft:#FCF1E4; --orange-border:#F1CFA4;
+  --shadow-sm:0 1px 3px rgba(21,56,41,0.06);
+  --shadow-md:0 3px 12px rgba(21,56,41,0.08);
+  --r-card:10px; --r-btn:6px; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--blue-ink)}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{margin:0;letter-spacing:-0.02em;line-height:1.1}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:10}
+.eyebrow{font-size:14px;font-weight:600;color:var(--blue-ink);margin-bottom:8px}
+.muted{color:var(--ink-2)}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:var(--r-btn);background:var(--blue);color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent}
+.btn:hover{background:var(--blue-hover)}
+.btn-lg{min-height:52px;padding:14px 26px;font-size:17px}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--border-strong)}.btn-ghost:hover{background:#F1F7F2}
+
+.top{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 0;position:sticky;top:0;z-index:5}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:var(--ink)}
+.logo{font-size:24px;font-weight:700;letter-spacing:-0.02em}
+.by{font-size:13px;color:var(--ink-2)}
+nav{display:flex;gap:26px;align-items:center;font-size:15px}
+nav a:not(.btn){color:var(--ink);text-decoration:none}nav a:not(.btn):hover{color:var(--blue-ink)}
+
+.hero{padding:80px 0 72px}
+.pill{font-size:13px;font-weight:600;color:var(--green-dark);background:var(--green-soft);padding:6px 12px;border-radius:9999px}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:700;letter-spacing:-0.03em;line-height:1.04;max-width:900px}
+.sub{font-size:21px;color:var(--ink-2);max-width:720px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.hero-demo{margin:28px 0 0;width:100%;max-width:560px;display:flex;flex-direction:column;gap:10px}
+.hero-demo figcaption,.note{font-size:13px;color:var(--ink-2)}
+
+.demo-panel{background:var(--surface);border-radius:var(--r-card);box-shadow:var(--shadow-md);padding:24px;display:flex;flex-direction:column;gap:10px;text-align:left;font-size:15px}
+.dp-head{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14px;color:var(--ink-2)}
+.dp-tag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--border-strong);border-radius:999px;padding:3px 9px}
+.dp-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0}
+.owed{color:var(--red-ink)}.check{color:var(--orange-ink)}
+.dp-check,.mini.warn{background:var(--orange-soft);border:1px solid var(--orange-border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.dp-btns{display:flex;gap:8px}
+.dp-ok,.dp-alt{border-radius:var(--r-btn);padding:8px 14px;font-weight:600;font-size:14px}
+.dp-ok{background:var(--blue);color:#fff}.dp-alt{background:var(--surface);border:1px solid var(--border-strong)}
+
+.problem,.who,.faq,.extras{background:var(--surface);padding:80px 0}
+.problem h2,.who h2,.how h2,.faq h2,.data h2,.extras h2{font-size:clamp(28px,3.6vw,40px);font-weight:700}
+.problem h2{max-width:760px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.card{background:var(--bg);border-radius:var(--r-card);padding:28px;display:flex;flex-direction:column;gap:10px}
+.card h3,.role h3{font-size:19px}
+.card p,.role p{color:var(--ink-2)}
+.role{border-top:3px solid var(--blue);padding-top:16px;display:flex;flex-direction:column;gap:8px}
+
+.how{padding:88px 0}
+.steps{list-style:none;margin:40px 0 16px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.step,.todo-claim>.step{background:var(--surface);border-radius:var(--r-card);box-shadow:var(--shadow-sm);padding:26px;display:flex;flex-direction:column;gap:16px;height:100%}
+.step-n{font-size:14px;font-weight:700;color:var(--blue-ink)}
+.step p{color:var(--ink-2)}
+.mini{border:1px solid var(--border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+
+.extras ul{margin:24px 0 0;padding-left:20px;display:grid;gap:10px;font-size:18px}
+
+.data{padding:80px 0}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;font-size:17px}
+.list li{background:var(--surface);border-radius:14px;padding:18px 20px}
+
+.qa details{border-bottom:1px solid var(--border);padding:18px 0}
+.qa details:last-child{border:0}
+.qa summary{font-size:18px;font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.qa details p{color:var(--ink-2);margin-top:6px}
+
+.cta{padding:88px 0}
+.cta h2{font-size:clamp(30px,4vw,44px);font-weight:700}
+
+.foot{border-top:1px solid var(--border);padding:24px 0;font-size:13px;color:var(--ink-2)}
+.foot a{color:var(--ink-2)}
+
+@media (max-width: 860px){
+  .hero{padding:40px 0 48px}
+  .split{grid-template-columns:1fr;gap:24px}
+  .cards3{grid-template-columns:1fr}
+  .problem,.who,.faq,.extras,.how,.data,.cta{padding:56px 0}
+}
+@media (max-width: 560px){
+  .by{display:none}
+  nav a:not(.btn){display:none}
+  .sub{font-size:17px}
+  .actions .btn{flex:1 1 100%}
+  .center{align-items:stretch;text-align:left}
+  .center .pill{align-self:flex-start}
+}
+
+/* Custody line under the hero (Mercury / Baselane pattern, hub #102 2441) */
+.custody{background:var(--forest);color:#E9F0EB}
+.custody-in{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:center;text-align:center;padding-top:18px;padding-bottom:18px}
+.custody strong{color:#fff;font-size:17px}.custody span{color:#BFD1C6;font-size:15px}
+
+/* For the rent payments nobody can place (concept D2) */
+.unplaced{background:var(--forest-2);color:#E9F0EB;padding:88px 0}
+.split2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.unplaced .eyebrow{color:#9CC7B2}
+.unplaced h2{font-size:clamp(30px,4vw,44px);font-weight:700;color:#fff;margin-bottom:16px}
+.lead2{color:#BFD1C6;font-size:18px;margin:0}
+.lines-fig{margin:0}.lines-fig figcaption{font-size:12px;color:#9DB5A7;margin-top:10px}
+.lines{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.lines li{background:#fff;color:var(--ink);border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center}
+.lines code{font:12.5px/1.4 ui-monospace,Menlo,monospace;color:#3B423E;overflow-wrap:anywhere}
+.chip{grid-column:1/-1;justify-self:start;font-size:13px;font-weight:600;border-radius:6px;padding:4px 8px}
+.chip.ok{background:var(--blue-soft);color:var(--blue-ink)}.chip.wait{background:var(--orange-soft);color:var(--orange-ink)}
+@media (max-width:760px){.split2{grid-template-columns:minmax(0,1fr);gap:28px}.unplaced{padding:56px 0}.custody-in{justify-content:flex-start;text-align:left}}
